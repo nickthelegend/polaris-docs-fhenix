@@ -40,3 +40,11 @@ Open [http://localhost:3000](http://localhost:3000) to view the documentation po
 
 ## 🌍 Contributing
 To update the documentation, modify the markdown files in the `contents/` directory. All changes should follow the standard technical documentation style guide.
+
+---
+
+## 📖 Key Documentation Modules
+The documentation CMS covers:
+* **FHEVM Privacy Integration**: Found in [`contents/docs/protocol/fhevm/index.mdx`](file:///d:/Project/fhenix/polaris-docs-fhenix/contents/docs/protocol/fhevm/index.mdx).
+* **Smart Contract Registry**: Real-time deployment registry on Ethereum Sepolia in [`contents/docs/protocol/smart-contracts/index.mdx`](file:///d:/Project/fhenix/polaris-docs-fhenix/contents/docs/protocol/smart-contracts/index.mdx).
+
